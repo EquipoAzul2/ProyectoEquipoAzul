@@ -15,6 +15,10 @@ class AtencionAlumnosActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContentView(R.layout.activity_atenciones_alumnos)
+        iniciarComponentes()
+        eventosClic()
     }
 
     fun iniciarComponentes(){
@@ -30,6 +34,7 @@ class AtencionAlumnosActivity : AppCompatActivity() {
 
         btnSave.setOnClickListener {
             Toast.makeText(this, "Guardar", Toast.LENGTH_SHORT).show()
+            finish()
         }
     }
 }
