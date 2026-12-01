@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/gray_100">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <ImageView android:layout_width="220dp" android:layout_height="76dp"
+            android:layout_gravity="center_horizontal" android:src="@drawable/ic_conalep_brand"
+            android:contentDescription="Imagen institucional provisional"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="22sp" android:textStyle="bold"
+            android:textColor="@color/conalep_dark_green" android:gravity="center" android:paddingTop="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/menu_title" android:textSize="16sp" android:textColor="@color/gray_600"
+            android:gravity="center" android:padding="12dp"/>
+        <Button android:id="@+id/btn_carreras" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_carreras" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_semestres" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_semestres" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_materias" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_materias" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_plan_estudios" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_plan_estudios" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_maestros" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_maestros" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_horarios" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_horarios" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_grupos" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_grupos" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_asignaciones" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_asignaciones" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_alumnos" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_alumnos" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_asistencias" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_asistencias" android:backgroundTint="@color/conalep_green"/>
+        <Button android:id="@+id/btn_atenciones" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/module_atenciones" android:backgroundTint="@color/conalep_green"/>
+    </LinearLayout>
+</ScrollView>

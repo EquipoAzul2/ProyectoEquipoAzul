@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asistencia Escolar CONALEP</string>
+    <string name="app_subtitle">Sistema de administración escolar</string>
+    <string name="menu_title">Módulos del sistema</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_update">Actualizar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_search">Buscar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="hint_select">Seleccione una opción</string>
+    <string name="module_carreras">Carreras</string>
+    <string name="module_semestres">Semestres</string>
+    <string name="module_materias">Materias</string>
+    <string name="module_plan_estudios">Plan de estudios</string>
+    <string name="module_maestros">Maestros y usuarios</string>
+    <string name="module_horarios">Horarios</string>
+    <string name="module_grupos">Grupos</string>
+    <string name="module_asignaciones">Asignaciones</string>
+    <string name="module_alumnos">Alumnos</string>
+    <string name="module_asistencias">Asistencias</string>
+    <string name="module_atenciones">Atenciones a alumnos</string>
+    <string name="menu_subtitle">Sistema de administración escolar</string>
+    <string name="menu_section_title">Módulos del sistema</string>
+    <string name="menu_exit">Salir de la aplicación</string>
+    <string name="menu_logo_description">Identidad gráfica provisional</string>
+    <string name="menu_option_image">Imagen del módulo</string>
+</resources>

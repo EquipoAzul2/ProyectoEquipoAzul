@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="@color/gray_100">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Alumnos"
+            android:textColor="@color/conalep_dark_green" android:textStyle="bold" android:textSize="22sp" android:paddingBottom="12dp"/>
+        <EditText android:id="@+id/et_matricula" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Matrícula"
+            android:inputType="text" android:padding="8dp"/>
+        <EditText android:id="@+id/et_nombre_alumno" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre"
+            android:inputType="text" android:padding="8dp"/>
+        <EditText android:id="@+id/et_apellido_paterno" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Apellido paterno"
+            android:inputType="text" android:padding="8dp"/>
+        <EditText android:id="@+id/et_apellido_materno" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Apellido materno"
+            android:inputType="text" android:padding="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Carrera" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_carrera" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Semestre" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_semestre" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Grupo" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_grupo" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <EditText android:id="@+id/et_foto_uri" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="URI de fotografía (opcional)"
+            android:inputType="text" android:padding="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estado" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_activo" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end" android:paddingTop="20dp">
+            <Button android:id="@+id/btn_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_cancel" android:backgroundTint="@color/conalep_light_green"/>
+            <Button android:id="@+id/btn_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/action_save" android:backgroundTint="@color/conalep_green"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

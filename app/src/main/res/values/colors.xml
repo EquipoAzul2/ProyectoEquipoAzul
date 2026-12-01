@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de referencia; confirmar tonos con el manual de identidad vigente -->
+    <color name="conalep_green">#006B3F</color>
+    <color name="conalep_dark_green">#004D2C</color>
+    <color name="conalep_light_green">#E8F3ED</color>
+    <color name="conalep_red">#B3262D</color>
+    <color name="conalep_gold">#D5A52A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#202124</color>
+    <color name="gray_100">#F5F6F7</color>
+    <color name="gray_300">#DADCE0</color>
+    <color name="gray_600">#5F6368</color>
+    <color name="error">#B3261E</color>
+</resources>

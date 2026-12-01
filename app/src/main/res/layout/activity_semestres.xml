@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="@color/gray_100">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Semestres"
+            android:textColor="@color/conalep_dark_green" android:textStyle="bold" android:textSize="22sp" android:paddingBottom="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Carrera" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_carrera" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <EditText android:id="@+id/et_numero_semestre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número de semestre"
+            android:inputType="number" android:padding="8dp"/>
+        <EditText android:id="@+id/et_nombre_semestre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre del semestre"
+            android:inputType="text" android:padding="8dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end" android:paddingTop="20dp">
+            <Button android:id="@+id/btn_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_cancel" android:backgroundTint="@color/conalep_light_green"/>
+            <Button android:id="@+id/btn_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/action_save" android:backgroundTint="@color/conalep_green"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

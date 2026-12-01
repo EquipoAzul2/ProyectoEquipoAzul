@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="@color/gray_100">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Atenciones a alumnos"
+            android:textColor="@color/conalep_dark_green" android:textStyle="bold" android:textSize="22sp" android:paddingBottom="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Alumno" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_alumno" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Prefecto" android:textColor="@color/black" android:paddingTop="8dp"/>
+        <Spinner android:id="@+id/sp_prefecto" android:layout_width="match_parent" android:layout_height="48dp" android:prompt="@string/hint_select"/>
+        <EditText android:id="@+id/et_fecha_atencion" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Fecha de atención"
+            android:focusable="false" android:clickable="true" android:inputType="none"/>
+        <EditText android:id="@+id/et_notas" android:layout_width="match_parent" android:layout_height="110dp" android:hint="Notas"
+            android:gravity="top|start" android:inputType="textMultiLine" android:padding="10dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end" android:paddingTop="20dp">
+            <Button android:id="@+id/btn_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_cancel" android:backgroundTint="@color/conalep_light_green"/>
+            <Button android:id="@+id/btn_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/action_save" android:backgroundTint="@color/conalep_green"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

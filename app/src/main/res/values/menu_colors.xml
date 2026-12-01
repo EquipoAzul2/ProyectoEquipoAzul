@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="menu_green">#006B3F</color>
+    <color name="menu_green_dark">#004D2C</color>
+    <color name="menu_green_light">#E8F3ED</color>
+    <color name="menu_red">#B3262D</color>
+    <color name="menu_background">#F4F6F5</color>
+    <color name="menu_text_secondary">#626B66</color>
+</resources>
