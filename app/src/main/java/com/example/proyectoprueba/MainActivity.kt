@@ -13,6 +13,8 @@ import androidx.core.view.WindowInsetsCompat
 class MainActivity : AppCompatActivity() {
     private lateinit var btnCarreras : Button
     private lateinit var btnAlumno : Button
+
+    private lateinit var btnMaestros: Button
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
