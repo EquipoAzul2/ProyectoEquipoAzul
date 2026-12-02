@@ -13,7 +13,8 @@ import androidx.core.view.WindowInsetsCompat
 class MainActivity : AppCompatActivity() {
     private lateinit var btnCarreras : Button
     private lateinit var btnAlumno : Button
-    private lateinit var btnMaterias: Button
+    private lateinit var btnhorarios : Button
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -27,7 +28,7 @@ class MainActivity : AppCompatActivity() {
 
     fun IniciarComponentes(){
         btnAlumno = findViewById(R.id.btn_alumnos)
-        btnMaterias = findViewById(R.id.btn_materias)
+        btnhorarios = findViewById(R.id.btn_horarios)
 
     }
     fun  eventosClick(){
@@ -37,10 +38,11 @@ class MainActivity : AppCompatActivity() {
             intent = Intent(this, AlumnosActivity::class.java)
             startActivity(intent)
         }
-
-        btnMaterias.setOnClickListener {
-            intent = Intent(this, MateriasActivity::class.java)
+        btnhorarios.setOnClickListener {
+            intent = Intent(this, horariosActivity::class.java)
             startActivity(intent)
         }
+
+
     }
 }
