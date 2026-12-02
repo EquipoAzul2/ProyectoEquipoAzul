@@ -1,5 +1,6 @@
 package com.example.proyectoprueba
 
+
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
@@ -7,6 +8,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+
 
 class MainActivity : AppCompatActivity() {
     private lateinit var btnAlumno: Button
@@ -21,13 +23,16 @@ class MainActivity : AppCompatActivity() {
         IniciarComponentes()
         eventosClick()
 
+
     }
+
 
     fun IniciarComponentes(){
         btnAlumno = findViewById(R.id.btn_alumnos)
         btnAtencionAlumnos = findViewById(R.id.btn_atenciones)
     }
     fun  eventosClick(){
+
 
         btnAlumno.setOnClickListener {
             intent = Intent(this, AlumnosActivity::class.java)
